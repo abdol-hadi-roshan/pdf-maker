@@ -1,6 +1,6 @@
 streamlit
 google-genai
-fpdf2
+weasyprint
+markdown
 pillow
-arabic-reshaper
-python-bidi
+pydantic
